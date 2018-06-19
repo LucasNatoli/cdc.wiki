@@ -3,4 +3,4 @@
 * express-session
 * body-parser
 * mysql
-
+* sequelize
